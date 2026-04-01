@@ -1,0 +1,18 @@
+[project]
+name = "gpu-server-setup"
+version = "0.4.9"
+description = "Один клик — удалённый GPU-сервер с Ollama + VS Code Remote"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "The Fool"}]
+requires-python = ">=3.9"
+dependencies = [
+    "typer[all]>=0.12",
+    "rich>=13.7",
+    "paramiko>=3.4",
+    "pydantic-settings>=2.5",
+    "tomli>=2.0; python_version >= '3.9'",
+]
+
+[project.scripts]
+gpu-server-setup = "gpu_setup.cli:app"
